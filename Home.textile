@@ -1,1 +1,0 @@
-This tree contains the source files and SVG images for my "Introduction to Asynchronous Programming and Twisted":http://krondo.com/blog/?page_id=1327 series.
